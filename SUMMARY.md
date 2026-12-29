@@ -16,3 +16,7 @@ interior 25%.
 Breaks kept: pi-trap not reproduced R 1.000; blind observer 0.60-0.69;
 fragment leak A 0.31; dim120 with-key 0.55-0.59 dimension lesson;
 ring offset 0 R 0.750 trap. Geometry decides.
+
+Deep make100: **18/20 + 18/20**, repair **4/4 + 4/4**, tests deep 6/6.
+Weak-nucleus hex 141 steps vs ring 330; Byzantine magnitude 0.498
+at 25%, median 0.999; breaks D2/D9 kept. See deep/SUMMARY.md.

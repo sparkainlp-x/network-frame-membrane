@@ -32,6 +32,15 @@ Stdlib + numpy only.
 - Energy utility argmax interior at 25% fragment budget.
 - V2 repair **1/4 + 1/4**, V3 repair **2/4 + 3/4**, breaks kept.
 
+## Deep make100 (breaks kept)
+Deep **18/20 + 18/20**, repair **4/4 + 4/4**. Topology all R 1.000 with
+nucleus; weak nucleus hex converges 141 steps vs ring 330. Gated
+routing attack delta exactly 0.0. Partition heal identity 0.999,
+expired consent delta exactly 0.0. Byzantine forged accepted 0,
+magnitude 0.498 at 25% Byzantine, median alignment 0.999. Alignment
+audit: wrong reference R 1.000, alignment -1.000. Layered field ratio
+11.7. Telemetry priority precision 1.0. Utility argmax interior degree.
+
 ## Breaks kept
 Pi-trap not reproduced in this hex geometry: R 1.000 at exact opposition.
 Blind observer fingerprint 0.60-0.69 vs bar 0.60. Gated fragment leak
@@ -46,3 +55,6 @@ toy, not cryptography. Coefficient-space fragment recovery is exact
 linear algebra when equations exceed dimensions, disclosed, not magic.
 Next falsifiable step: external replication, then real network latency
 and dropout measurements with credentialed collaborators.
+
+Deep breaks: strong nucleus dominates topology convergence; Byzantine
+mean-angle stays honest at 25%, magnitude is the damage measure.

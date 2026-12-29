@@ -41,6 +41,16 @@ magnitude 0.498 at 25% Byzantine, median alignment 0.999. Alignment
 audit: wrong reference R 1.000, alignment -1.000. Layered field ratio
 11.7. Telemetry priority precision 1.0. Utility argmax interior degree.
 
+## Fix combined design
+Weak nucleus Kn=0.2 + hex + median aggregation + correlated clock +
+dual gate federation: **16/16 + 16/16**, fresh seeds, prereg frozen.
+Weak hex converges 135-137 steps vs weak ring 230-331; strong ring
+27-30 steps still wins absolute speed, disclosed. Median Byzantine
+alignment 0.995-0.999, mean magnitude is damage measure. Correlated
+clock routing 0.954-0.959 vs white jitter 0.143-0.164. Gate and
+federation missing-leg delta exactly 0.0. Wrong reference R 1.000
+alignment -1.000. Previous breaks stand.
+
 ## Breaks kept
 Pi-trap not reproduced in this hex geometry: R 1.000 at exact opposition.
 Blind observer fingerprint 0.60-0.69 vs bar 0.60. Gated fragment leak

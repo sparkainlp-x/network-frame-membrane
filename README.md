@@ -71,4 +71,4 @@ mean-angle stays honest at 25%, magnitude is the damage measure.
 
 ## Play it
 
-Astonishing playable game built with Muse: 8 levels, live membrane network, dual gates, storm dropout, order is not meaning, Byzantine median, fix-design finale. Public link added after Jean shares it.
+Astonishing playable game built with Muse: 8 levels, live membrane network, dual gates, storm dropout, order is not meaning, Byzantine median, fix-design finale. Play: https://muse.ai/s/network-frame-membrane-game-kz6xxxm0xgxixaxo2/RizcncqGkjNdQCQt_iy9VMEsU0goNLuuRrhHPtp4uz4

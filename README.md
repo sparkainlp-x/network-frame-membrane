@@ -68,3 +68,7 @@ and dropout measurements with credentialed collaborators.
 
 Deep breaks: strong nucleus dominates topology convergence; Byzantine
 mean-angle stays honest at 25%, magnitude is the damage measure.
+
+## Play it
+
+Astonishing playable game built with Muse: 8 levels, live membrane network, dual gates, storm dropout, order is not meaning, Byzantine median, fix-design finale. Public link added after Jean shares it.
